@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liste des Recettes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+  <section class="filters container">
+    <input type="text" id="search" placeholder="Rechercher une recette...">
+    <select id="category">
+      <option value="all">Toutes</option>
+      <option value="plat">Plats</option>
+      <option value="dessert">Desserts</option>
+      <option value="rapide">Rapide</option>
+    </select>
+  </section>
+
+  <section class="recipes-grid">
+    <article class="recipe-card" data-category="plat">
+      <img src="https://th.bing.com/th/id/OIP.XYfvx_Da-INB5fLUpk3TKwHaHa?w=266&h=200&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" 
+           alt="Garba ivoirien">
+      <h3>Garba ivoirien</h3>
+      <p>Attiéké et poisson thon frit.</p>
+    </article>
+
+    <article class="recipe-card" data-category="plat">
+      <img src="https://recettesdafrique.com/wp-content/uploads/2022/12/Foutou-sauce-graine.jpg" alt="Foutou sauce graine">
+      <h3>Foutou sauce graine</h3>
+      <p>Plat ivoirien riche et savoureux.</p>
+    </article>
+      
+    <article class="recipe-card" data-category="plat">
+      <img src="https://th.bing.com/th/id/OIP.n3XCpQVw3419uasrAhEX2AHaI8?w=148&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Placali sauce gombo">
+      <h3>Placali sauce gombo</h3>
+      <p>Plat ivoirien fait à base de semoule de manioc et du gombo.</p>
+    </article>
+      
+    <article class="recipe-card" data-category="rapide">
+      <img src="https://th.bing.com/th?q=Poulet+Brais%c3%a9+Fast+Food&w=120&h=120&c=1&rs=1&qlt=70&o=7&cb=1&dpr=1.5&pid=InlineBlock&rm=3&ucfimg=1&mkt=fr-FR&cc=FR&setlang=fr&adlt=moderate&t=1&mw=247" alt="Poulet braisé">
+      <h3>Poulet braisé</h3>
+      <p>Mariné et grillé, rapide à préparer.</p>
+    </article>
+      
+     <article class="recipe-card" data-category="dessert">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/ALLOCO_AUX_OEUFS_BOUILLIS.jpg/500px-ALLOCO_AUX_OEUFS_BOUILLIS.jpg" alt="Alloco">
+      <h3>Alloco</h3>
+      <p>Bananes plantain frites.</p>
+    </article>
+
+    <article class="recipe-card" data-category="dessert">
+      <img src="https://th.bing.com/th/id/OIP.wlx1FaZiNuoTkkf3OmporwHaHa?w=171&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Agbaclaclo">
+      <h3>Agbaclaclo</h3>
+      <p>Un dessert gourmand avec du coco.</p>
+    </article>
+
+    <article class="recipe-card" data-category="dessert">
+      <img src="https://th.bing.com/th/id/OIP.Ssq4234Bu4TqtIltFare1wHaEK?w=308&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt="Salade fraîche">
+      <h3>Yaourt grotto</h3>
+      <p>Du lait caillé.</p>
+    </article>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Mes Recettes - Tous droits réservés</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
